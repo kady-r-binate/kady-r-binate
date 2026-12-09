@@ -1,4 +1,4 @@
-![Kady Binate Banner](banner.jpg)
+![Kady Binate Banner](banner.svg)
 
 ![Let's Connect](header-connect.svg)
 
