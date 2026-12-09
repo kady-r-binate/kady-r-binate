@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 124" width="1200" height="124" role="img" aria-label="GitHub in numbers.">
+<defs>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d4af6a"/><stop offset=".55" stop-color="#d4af6a" stop-opacity=".45"/><stop offset="1" stop-color="#d4af6a" stop-opacity="0"/></linearGradient>
+<linearGradient id="gt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b8924a"/><stop offset=".5" stop-color="#f0d28a"/><stop offset="1" stop-color="#c9a15a"/></linearGradient>
+<radialGradient id="dot"><stop offset="0" stop-color="#fff3d6"/><stop offset=".35" stop-color="#fff3d6" stop-opacity=".5"/><stop offset="1" stop-color="#fff3d6" stop-opacity="0"/></radialGradient>
+<linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff3d6" stop-opacity="0"/><stop offset=".5" stop-color="#fff3d6" stop-opacity=".12"/><stop offset="1" stop-color="#fff3d6" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="1" y="1" width="1198" height="122" rx="16"/></clipPath>
+</defs>
+<rect x="1" y="1" width="1198" height="122" rx="16" fill="#14100e"/>
+<text x="56" y="38" font-family="'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="3" fill="#d4af6a"><tspan opacity=".6">04</tspan>  ACTIVITY</text>
+<text x="1144" y="38" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="3" fill="#f4ead8" opacity=".5">LIVE STATS</text>
+<text x="56" y="84" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="44" fill="#f4ead8">GitHub in <tspan font-style="italic" fill="url(#gt)">numbers.</tspan></text>
+<rect x="56" y="103" width="1088" height="1.5" fill="url(#ln)"/>
+<circle cy="104" r="9" fill="url(#dot)"><animate attributeName="cx" values="56;1080" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.8;1" dur="7s" repeatCount="indefinite"/></circle>
+<g clip-path="url(#c)"><polygon points="0,0 140,0 100,124 -40,124" fill="url(#sw)"><animateTransform attributeName="transform" type="translate" values="-300 0;-300 0;1400 0" keyTimes="0;.5;1" dur="9s" repeatCount="indefinite"/></polygon></g>
+<rect x="1" y="1" width="1198" height="122" rx="16" fill="none" stroke="#d4af6a" stroke-opacity=".25"/>
+</svg>
