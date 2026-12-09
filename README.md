@@ -5,7 +5,7 @@
 <p align="center">
   <a href="mailto:Binate89@gmail.com"><img src="btn-email.svg" alt="Email" width="32%"></a>
   <a href="https://www.linkedin.com/in/kady-ramata-binate"><img src="btn-linkedin.svg" alt="LinkedIn" width="32%"></a>
-  <a href="#"><img src="btn-portfolio.svg" alt="Portfolio" width="32%"></a>
+  <a href="https://github.com/kady-r-binate/kady-r-binate.github.io"><img src="btn-portfolio.svg" alt="Portfolio" width="32%"></a>
 </p>
 
 ![About Me](header-about.svg)
