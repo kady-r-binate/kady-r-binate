@@ -22,13 +22,13 @@ Whether evaluating a deal's strategic fit, testing market assumptions, or tracki
 ![Featured Work](header-work.svg)
 
 [![Project 1](project-1.svg)](#)
-* **ESG Integration in European Energy M&A (2018–2025)** :* Understand how sustainability pressures reshape real deal-making in capital-intensive energy markets. Analyzed investment bank-advised European energy transactions to see how ESG criteria influence transaction practices and economic outcomes.
+* **ESG Integration in European Energy M&A (2018–2025)** : Understand how sustainability pressures reshape real deal-making in capital-intensive energy markets. Analyzed investment bank-advised European energy transactions to see how ESG criteria influence transaction practices and economic outcomes.
 
 [![Project 2](project-2.svg)](#)
-* **Purchasing Power Parity (PPP) Econometric Study (2010–2024)** :* Put classical exchange-rate theory to the test on real macro data. Modeled monthly CPI ratios against USD/EUR movements between Germany and the US to evaluate whether purchasing power parity holds empirically.
+* **Purchasing Power Parity (PPP) Econometric Study (2010–2024)** : Put classical exchange-rate theory to the test on real macro data. Modeled monthly CPI ratios against USD/EUR movements between Germany and the US to evaluate whether purchasing power parity holds empirically.
 
 [![Project 3](project-3.svg)](#)
-* **Luxury vs. Consumer Staples Portfolio Optimization (R, 2020–2025)** :* Examine how cyclical luxury stocks and defensive consumer staples balance risk, return, and market reactions. Combined Markowitz optimization (Sharpe ratio of 0.8683), CAPM/multi-factor testing, random walk checks, and an LVMH event study (+12.12% abnormal return) in a reproducible Quarto report.
+* **Luxury vs. Consumer Staples Portfolio Optimization (R, 2020–2025)** : Examine how cyclical luxury stocks and defensive consumer staples balance risk, return, and market reactions. Combined Markowitz optimization (Sharpe ratio of 0.8683), CAPM/multi-factor testing, random walk checks, and an LVMH event study (+12.12% abnormal return) in a reproducible Quarto report.
 
 [![Project 4](project-4.svg)](#)
-* **Fraud Detection on Imbalanced Transaction Data (Python)** :* Catch rare fraudulent transactions without drowning teams in false alerts. Compared decision tree, linear SVM, and RBF SVM classifiers on 10,000 transactions (0.20% fraud rate) using precision, recall, F1-score, and ROC to find the best risk/false-positive trade-off.
+* **Fraud Detection on Imbalanced Transaction Data (Python)** : Catch rare fraudulent transactions without drowning teams in false alerts. Compared decision tree, linear SVM, and RBF SVM classifiers on 10,000 transactions (0.20% fraud rate) using precision, recall, F1-score, and ROC to find the best risk/false-positive trade-off.
